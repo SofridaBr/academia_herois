@@ -1,0 +1,74 @@
+/* BASE */
+.home-container {
+    background: linear-gradient(135deg, #0d1b2a, #1b263b);
+    min-height: 100vh;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* TOP BAR */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: rgba(0,0,0,0.3);
+    align-items: center;
+}
+
+.topbar h1 {
+    color: #e63946;
+}
+
+.actions button {
+    margin-left: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #e63946;
+    color: white;
+}
+
+.logout {
+    background: #555;
+}
+
+/* GRID */
+.hero-grid {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px;
+    justify-content: center;
+}
+
+/* CARD */
+.hero-card {
+    background: #16213e;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.hero-card:hover {
+    transform: scale(1.05);
+}
+
+.card-actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.card-actions .danger {
+    background: #e63946;
+    color: white;
+}

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>HeroCity - Sistema de Heróis</title>
+
+<style>
+/* ===== BASE ===== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #1b2a4a, #0b132b 60%);
+    color: white;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #4ea8de;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #dbe7ff;
+}
+
+.btn {
+    background: #4ea8de;
+    padding: 10px 16px;
+    border-radius: 10px;
+    color: white;
+}
+
+/* ===== HERO ===== */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 90px 60px;
+    align-items: center;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.1;
+}
+
+.hero-content span {
+    color: #4ea8de;
+}
+
+.hero-content p {
+    margin-top: 15px;
+    color: #b9c7e6;
+    max-width: 520px;
+}
+
+/* BOTÕES */
+.actions {
+    margin-top: 25px;
+}
+
+.btn-primary {
+    background: #4ea8de;
+    padding: 12px 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    margin-right: 10px;
+    box-shadow: 0 0 20px rgba(78,168,222,0.4);
+}
+
+.btn-outline {
+    border: 1px solid #4ea8de;
+    padding: 12px 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #dbe7ff;
+}
+
+/* ===== STATS ===== */
+.stats {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.glass-card {
+    width: 200px;
+    padding: 20px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+    text-align: center;
+}
+
+.glass-card h2 {
+    color: #4ea8de;
+}
+
+/* ===== FEATURES ===== */
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 70px;
+}
+
+.feature-card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 16px;
+    width: 260px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: #4ea8de;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #6c7a89;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">HeroCity</div>
+
+    <nav>
+        <a href="#">Entrar</a>
+        <a href="#" class="btn">Criar conta</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-content">
+        <h1>
+            Sistema de<br>
+            <span>Gestão de Heróis</span>
+        </h1>
+
+        <p>
+            Controle completo dos heróis da cidade com cadastro, gerenciamento e monitoramento em tempo real.
+        </p>
+
+        <div class="actions">
+            <a href="#" class="btn-primary">Começar agora</a>
+            <a href="#" class="btn-outline">Acessar sistema</a>
+        </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats">
+
+        <div class="glass-card">
+            <h2>120+</h2>
+            <p>Heróis ativos</p>
+        </div>
+
+        <div class="glass-card">
+            <h2>34</h2>
+            <p>Missões em andamento</p>
+        </div>
+
+        <div class="glass-card">
+            <h2>99%</h2>
+            <p>Taxa de sucesso</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+
+    <div class="feature-card">
+        <h3>🦸 Cadastro de Heróis</h3>
+        <p>Registre heróis com nome, poder, nível e status operacional.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>⚡ Gestão Inteligente</h3>
+        <p>Edite, atualize e organize todos os heróis da cidade.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>🛡️ Segurança Total</h3>
+        <p>Sistema protegido para manter a cidade segura.</p>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 HeroCity • Sistema oficial de proteção da cidade</p>
+</footer>
+
+</body>
+</html>

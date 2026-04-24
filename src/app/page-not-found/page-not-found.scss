@@ -1,0 +1,22 @@
+.hero-theme {
+    background: linear-gradient(135deg, #0d1b2a, #1b263b);
+    color: #fff;
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1 {
+    font-size: 120px;
+    color: #e63946;
+}
+
+.btn {
+    background: #e63946;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
