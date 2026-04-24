@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-page-not-found',
@@ -6,4 +7,11 @@ import { Component } from '@angular/core';
   templateUrl: './page-not-found.html',
   styleUrl: './page-not-found.scss',
 })
-export class PageNotFound {}
+export class PageNotFound {
+  constructor(private router: Router){}
+
+  goToLading(){
+    this.router.navigate(['/lading-page']);
+  }
+
+}
