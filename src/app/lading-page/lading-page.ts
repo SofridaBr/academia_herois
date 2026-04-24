@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-lading-page',
@@ -6,4 +7,19 @@ import { Component } from '@angular/core';
   templateUrl: './lading-page.html',
   styleUrl: './lading-page.scss',
 })
-export class LadingPage {}
+export class LadingPage {
+
+  constructor(private router: Router){}
+
+  goToLogin(){
+  this.router.navigate(['/login']);
+  }
+
+
+
+  goToRegister(){
+    this.router.navigate(['/register']);
+  }
+
+}
+

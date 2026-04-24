@@ -1,34 +1,73 @@
+/* FUNDO PADRÃO DO SISTEMA */
 .hero-theme {
-    background: linear-gradient(135deg, #0b132b, #1c2541);
+    background: radial-gradient(circle at top, #1b2a4a, #0b132b 60%);
     height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 35px;
+    border-radius: 16px;
+    width: 320px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
+}
+
+/* TÍTULO */
+.card h2 {
+    margin-bottom: 20px;
+    color: #4ea8de;
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: rgba(255,255,255,0.08);
     color: white;
 }
 
-.card {
-    background: #16213e;
-    padding: 30px;
-    border-radius: 15px;
-    width: 320px;
-    text-align: center;
-}
-
-input {
-    width: 100%;
-    margin: 8px 0;
-    padding: 10px;
-    border-radius: 8px;
-    border: none;
-}
-
+/* BOTÃO */
 button {
     width: 100%;
     padding: 12px;
-    background: #e63946;
+    margin-top: 15px;
+    background: #4ea8de;
     border: none;
-    border-radius: 8px;
+    border-radius: 10px;
     color: white;
     cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    box-shadow: 0 0 15px rgba(78,168,222,0.6);
+}
+
+/* TEXTO */
+p {
+    margin-top: 15px;
+    color: #b9c7e6;
+}
+
+/* LINK */
+a {
+    color: #4ea8de;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
 }

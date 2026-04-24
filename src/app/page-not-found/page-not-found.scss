@@ -1,22 +1,56 @@
+/* FUNDO PADRÃO */
 .hero-theme {
-    background: linear-gradient(135deg, #0d1b2a, #1b263b);
-    color: #fff;
-    text-align: center;
+    background: radial-gradient(circle at top, #1b2a4a, #0b132b 60%);
     height: 100vh;
     display: flex;
-    flex-direction: column;
     justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
 }
 
-h1 {
-    font-size: 120px;
-    color: #e63946;
+/* CARD */
+.error-card {
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 40px;
+    border-radius: 18px;
+    text-align: center;
+    width: 320px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.4);
 }
 
+/* 404 GRANDE */
+.error-card h1 {
+    font-size: 80px;
+    margin: 0;
+    color: #4ea8de;
+    text-shadow: 0 0 20px rgba(78,168,222,0.6);
+}
+
+/* SUBTÍTULO */
+.error-card h2 {
+    margin: 10px 0;
+}
+
+/* TEXTO */
+.error-card p {
+    color: #b9c7e6;
+}
+
+/* BOTÃO */
 .btn {
-    background: #e63946;
-    padding: 12px 25px;
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: #4ea8de;
     color: white;
     text-decoration: none;
-    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    box-shadow: 0 0 15px rgba(78,168,222,0.7);
 }
