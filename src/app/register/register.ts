@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { ApiService } from '../services/api';
 import { FormsModule } from '@angular/forms';
+import { Route, Router } from '@angular/router';
 
 @Component({
   selector: 'app-register',
@@ -14,7 +15,7 @@ export class Register{
   email = '';
   password = '';
 
-  constructor(private api: ApiService) {}
+  constructor(private api: ApiService, private route: Router) {}
 
   register() {
     const data = {
@@ -26,6 +27,7 @@ export class Register{
     this.api.register(data).subscribe({
       next: (res) => {
         alert('Usuário cadastrado!');
+        this.route.navigate(['/home']);
       },
       error: (err) => {
         alert('Erro ao cadastrar');
