@@ -12,7 +12,7 @@ export const routes: Routes = [
     {path: 'home' , component: Home},
     {path: 'login' , component: Login},
     { path: 'register', component: Register},
-    {path: 'create_hero' , component: CreateHero},
+    {path: 'create-hero' , component: CreateHero},
     {path: '' , component: LadingPage},
     {path: '**' , component: PageNotFound}
 

@@ -10,4 +10,11 @@
         <p>Não tem cadastro?</p>
         <button (click)="goToRegister()">Criar conta</button>
     </div>
+
+    <div>
+        <input [(ngModel)]="email" placeholder="Email">
+        <input [(ngModel)]="password" type="password" placeholder="Senha">
+
+        <button (click)="login()">Entrar</button>
+    </div>
 </div>

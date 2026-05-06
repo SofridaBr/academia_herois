@@ -1,15 +1,14 @@
 <div class="container hero-theme">
     <div class="card">
         <h2>Cadastro de Herói</h2>
+        <input [(ngModel)]="name" name="name" placeholder="Nome">
+        <input [(ngModel)]="email" name="email" placeholder="Email">
+        <input [(ngModel)]="password" name="password" type="password" placeholder="Senha">
 
-        <input type="text" placeholder="Nome do herói">
-        <input type="text" placeholder="Poder especial">
-        <input type="email" placeholder="Email">
-        <input type="password" placeholder="Senha">
-
-        <button>Cadastrar</button>
+        <button (click)="register()">Cadastrar</button>
 
         <p>Já tem conta?</p>
         <a routerLink="/login">Entrar</a>
     </div>
+   
 </div>

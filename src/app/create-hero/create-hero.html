@@ -27,4 +27,11 @@
 
     </div>
 
+    <div>
+        <input [(ngModel)]="name" placeholder="Nome do herói">
+        <input [(ngModel)]="power" placeholder="Poder">
+        <input [(ngModel)]="points" type="number" placeholder="Pontos">
+
+        <button (click)="createHero()">Criar</button>
+    </div>
 </div>

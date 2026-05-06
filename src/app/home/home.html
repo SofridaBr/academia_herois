@@ -9,6 +9,20 @@
             <button routerLink="/login" class="logout">Sair</button>
         </div>
     </header>
+    <section>
+        <h1>Lorem ipsum dplicaboluptate laboriosam vel laudantium voluptatem accusamus. Commodi, omnis illum?</h1>
+        <div *ngFor="let hero of heroes">
+
+            <h3>{{ hero.name }}</h3>
+
+            <p>{{ hero.power }}</p>
+
+            <p>{{ hero.points }}</p>
+            <button (click)="deleteHero(hero.id)">Excluir</button>
+        </div>
+
+
+    </section>
 
     <!-- HERO LIST -->
     <section class="hero-grid">
